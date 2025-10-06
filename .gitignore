@@ -1,0 +1,50 @@
+# Web application files
+*.log
+*.tmp
+sessions/
+
+# Database files
+*.db
+*.sqlite
+*.sql.backup
+
+# Security tools output
+*.pcap
+*.cap
+reports/
+
+# Sensitive data (DO NOT COMMIT)
+passwords.txt
+keys/
+certificates/
+
+# IDE files
+.vscode/
+.idea/
+
+# Virtual environments
+venv/
+env/
+
+# Python files
+__pycache__/
+*.pyc
+
+# PHP specific
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test results
+test_results/
+vulnerability_scans/
+
+# Presentation files
+*.mp4
